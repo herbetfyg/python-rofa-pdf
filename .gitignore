@@ -1,0 +1,18 @@
+# Python virtual environment
+venv/
+myenv/
+__pycache__/
+
+# Environment variables
+.env
+
+# Output files
+output/
+logs/
+
+# Session files
+cookies.json
+
+# IDE specific files
+.idea/
+.vscode/

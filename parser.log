@@ -1,0 +1,478 @@
+2025-12-04 13:15:15 [INFO] rofa_parser - === ROFA PDF Parser started ===
+2025-12-04 13:15:15 [INFO] rofa_parser - Using INPUT_DIR=pdfs
+2025-12-04 13:15:15 [INFO] rofa_parser - Using OUTPUT_DIR=exports
+2025-12-04 13:15:15 [INFO] rofa_parser - Using INPUT_FILE=Prijslijst-ROFA-2025-versie-07-november-2025.pdf
+2025-12-04 13:15:15 [INFO] rofa_parser - Using OUTPUT_FILE=rofa_products.csv
+2025-12-04 13:15:15 [INFO] rofa_parser - Log file: parser.log
+2025-12-04 13:15:15 [INFO] rofa_parser - Using explicit Tesseract path: # optional: e.g. C:\Program Files\Tesseract-OCR\tesseract.exe
+2025-12-04 13:15:15 [INFO] rofa_parser - Starting parse for PDF: pdfs/Prijslijst-ROFA-2025-versie-07-november-2025.pdf
+2025-12-04 13:15:15 [INFO] rofa_parser - Output CSV will be written to: exports/rofa_products.csv
+2025-12-04 13:15:16 [INFO] rofa_parser - Extracting TOC-based categories from pages 2–6
+2025-12-04 13:15:16 [INFO] rofa_parser - Found category 'pag. 6-11' starting at page 12
+2025-12-04 13:15:16 [INFO] rofa_parser - Found category 'pag. 72-75' starting at page 76
+2025-12-04 13:15:16 [INFO] rofa_parser - Found category 'pag. 86-91' starting at page 92
+2025-12-04 13:15:16 [INFO] rofa_parser - Found category 'pag. 108-113' starting at page 114
+2025-12-04 13:15:16 [INFO] rofa_parser - Found category 'pag. 184-185' starting at page 186
+2025-12-04 13:15:16 [INFO] rofa_parser - Found category 'pag. 190-191' starting at page 192
+2025-12-04 13:15:16 [INFO] rofa_parser - Found category 'pag. 198-221' starting at page 222
+2025-12-04 13:15:16 [INFO] rofa_parser - Found category 'pag. 234-239' starting at page 240
+2025-12-04 13:15:17 [INFO] rofa_parser - PDF has 146 pages
+2025-12-04 13:15:18 [INFO] rofa_parser - Detected type header 'ONTWIKKELAAR EN FABRIKANT VAN DUURZAAM PROJECTMEUBILAIR' on page 1
+2025-12-04 13:15:21 [INFO] rofa_parser - Detected type header 'STOFGROEPEN' on page 4
+2025-12-04 13:15:21 [INFO] rofa_parser - Detected type header 'BEKLEDING IN LEER IS MOGELIJK: PRIJS OP AANVRAAG.' on page 4
+2025-12-04 13:15:21 [INFO] rofa_parser - Detected type header 'STOFGROEP 1' on page 4
+2025-12-04 13:15:22 [INFO] rofa_parser - Detected type header 'STOFGROEP 2 STOFGROEP 3' on page 5
+2025-12-04 13:15:24 [INFO] rofa_parser - Detected type header 'MODUPLUS SOFA' on page 7
+2025-12-04 13:15:25 [INFO] rofa_parser - Detected type header 'SE740M+ AR740M+' on page 8
+2025-12-04 13:15:25 [INFO] rofa_parser - Detected type header 'SE802+ AR920M+' on page 8
+2025-12-04 13:15:25 [INFO] rofa_parser - Detected type header 'LE461M+ AR370M+' on page 8
+2025-12-04 13:15:25 [INFO] rofa_parser - Detected type header 'LE381+ FW740M+' on page 8
+2025-12-04 13:15:26 [INFO] rofa_parser - Detected type header 'FW920M+ TW920M+' on page 9
+2025-12-04 13:15:26 [INFO] rofa_parser - Detected type header 'TW740M+ PI750M+' on page 9
+2025-12-04 13:15:26 [INFO] rofa_parser - Detected type header 'TW790M+ PI500M+' on page 9
+2025-12-04 13:15:26 [INFO] rofa_parser - Detected type header 'TW840M+ PIR500M+' on page 9
+2025-12-04 13:15:27 [INFO] rofa_parser - Detected type header 'ST650M+' on page 11
+2025-12-04 13:15:27 [INFO] rofa_parser - Detected type header 'AL640M+' on page 11
+2025-12-04 13:15:27 [INFO] rofa_parser - Switched category to 'pag. 6-11' at page 12
+2025-12-04 13:15:28 [INFO] rofa_parser - Detected type header '370M+' on page 12
+2025-12-04 13:15:28 [INFO] rofa_parser - Detected type header 'PDPLANT-740-' on page 12
+2025-12-04 13:15:28 [INFO] rofa_parser - Detected type header 'WKOPPEL-150M+ € 14 € 14 € 14 € 14' on page 12
+2025-12-04 13:15:28 [INFO] rofa_parser - Detected type header 'WKOPPEL-300M+ € 18 € 18 € 18 € 18' on page 12
+2025-12-04 13:15:30 [INFO] rofa_parser - Detected type header 'CUBIC180-1400M+ DUBBELCUBIC180-1400M+' on page 13
+2025-12-04 13:15:30 [INFO] rofa_parser - Detected type header 'CUBIC50-120M+ SINGLECUBIC180-1400M+' on page 13
+2025-12-04 13:15:30 [INFO] rofa_parser - Detected type header 'CUBICHALFOPEN50-120M+ LOUNGE3SIT-TABLE-M+' on page 13
+2025-12-04 13:15:32 [INFO] rofa_parser - Detected type header 'LOUNGE3SIT-M+ LOUNGE5SIT-TRIBUNE-M+' on page 14
+2025-12-04 13:15:32 [INFO] rofa_parser - Detected type header 'LOUNGE6SIT-2TABLE-M+ UTURN-7SIT-M+' on page 14
+2025-12-04 13:15:32 [INFO] rofa_parser - Detected type header 'LOUNGE8SIT-2PLANT-M+ L-2SIT-BOX-M+' on page 14
+2025-12-04 13:15:34 [INFO] rofa_parser - Detected type header 'DOUBLETRIBUNE-PLANTER-M+' on page 15
+2025-12-04 13:15:34 [INFO] rofa_parser - Detected type header 'TRIBUNE-PLANTER-M+' on page 15
+2025-12-04 13:15:34 [INFO] rofa_parser - Detected type header 'TRIBUNE-3SIT-PLANTER-M+' on page 15
+2025-12-04 13:15:36 [INFO] rofa_parser - Detected type header 'MODUPLUS ROOM' on page 16
+2025-12-04 13:15:39 [INFO] rofa_parser - Detected type header 'PHONEBOOTH (2 ZIJDEN GLAS) GESCHIKT VOOR MAX. 1 P. HYBRID PHONEBOOTH (2 ZIJDEN GLAS) GESCHIKT VOOR MAX. 1 P.' on page 19
+2025-12-04 13:15:39 [INFO] rofa_parser - Detected type header 'M+P-100 € 4.993 € 5.242 € 5.591 € 5.856 € 4.993 € 5.242 M+HP-120 € 6.098 € 6.357 € 6.721 € 6.998 € 6.098 € 6.357' on page 19
+2025-12-04 13:15:39 [INFO] rofa_parser - Detected type header 'PHONEBOOTH+ (1 ZIJDE GLAS) GESCHIKT VOOR MAX. 1 P. HYBRID PHONEBOOTH+ (1 ZIJDE GLAS) GESCHIKT VOOR MAX. 1 P.' on page 19
+2025-12-04 13:15:39 [INFO] rofa_parser - Detected type header 'M+P+-110 € 4.786 € 4.906 € 5.253 € 5.520 € 4.657 € 4.906 M+HP+-130 € 5.814 € 6.291 € 6.956 € 7.464 € 5.814 € 6.291' on page 19
+2025-12-04 13:15:40 [INFO] rofa_parser - Detected type header 'FOCUS XS (2 ZIJDEN GLAS) GESCHIKT VOOR MAX. 2 P. FOCUS S (2 ZIJDEN GLAS) GESCHIKT VOOR MAX. 2 P.' on page 20
+2025-12-04 13:15:40 [INFO] rofa_parser - Detected type header 'M+FRS-140 € 8.347 € 8.889 € 9.646 € 10.223 € 8.347 € 8.889' on page 20
+2025-12-04 13:15:40 [INFO] rofa_parser - Detected type header 'M+FRES-140 € 7.690 € 7.993 € 8.418 € 8.740 € 7.690 € 7.993' on page 20
+2025-12-04 13:15:40 [INFO] rofa_parser - Detected type header 'FOCUS XS+ (1 ZIJDE GLAS) GESCHIKT VOOR MAX. 2 P. FOCUS S+ (1 ZIJDE GLAS) GESCHIKT VOOR MAX. 2 P.' on page 20
+2025-12-04 13:15:40 [INFO] rofa_parser - Detected type header 'M+FRS+-150 € 8.000 € 8.757 € 9.818 € 10.626 € 8.000 € 8.757' on page 20
+2025-12-04 13:15:40 [INFO] rofa_parser - Detected type header 'M+FRES+-150 € 6.822 € 7.341 € 8.069 € 8.622 € 6.822 € 7.341' on page 20
+2025-12-04 13:15:41 [INFO] rofa_parser - Detected type header 'FOCUS L (2 ZIJDEN GLAS) GESCHIKT VOOR MAX. 2 - 4 P. MEETING XS (2 ZIJDEN GLAS) GESCHIKT VOOR MAX. 2 - 4 P.' on page 21
+2025-12-04 13:15:41 [INFO] rofa_parser - Detected type header 'M+FRL-160 € 9.454 € 9.994 € 10.752 € 11.329 € 9.454 € 9.994 M+MRES-175 € 12.297 € 12.887 € 13.870 € 14.854 € 12.297 € 12.887' on page 21
+2025-12-04 13:15:41 [INFO] rofa_parser - Detected type header 'FOCUS L+ (1 ZIJDE GLAS) GESCHIKT VOOR MAX. 2 - 4 P. MEETING XS+ (1 ZIJDE GLAS) GESCHIKT VOOR MAX. 2 - 4 P.' on page 21
+2025-12-04 13:15:41 [INFO] rofa_parser - Detected type header 'M+FRL+-170 € 8.612 € 9.369 € 10.430 € 11.238 € 8.612 € 9.369 M+MRES+175 € 11.816 € 12.739 € 14.277 € 15.815 € 11.816 € 12.739' on page 21
+2025-12-04 13:15:41 [INFO] rofa_parser - Detected type header 'MEETING S (2 ZIJDEN GLAS) GESCHIKT VOOR MAX. 4 P. MEETING M (2 ZIJDEN GLAS) GESCHIKT VOOR MAX. 6 P.' on page 22
+2025-12-04 13:15:41 [INFO] rofa_parser - Detected type header 'M+MRS-180 € 13.442 € 14.307 € 15.519 € 16.442 € 13.442 € 14.307 M+MRM-190 € 16.495 € 17.641 € 19.246 € 20.469 € 16.495 € 17.641' on page 22
+2025-12-04 13:15:41 [INFO] rofa_parser - Detected type header 'MEETING S+ (1 ZIJDE GLAS) GESCHIKT VOOR MAX. 4 P. MEETING M+ (1 ZIJDE GLAS) GESCHIKT VOOR MAX. 6 P.' on page 22
+2025-12-04 13:15:41 [INFO] rofa_parser - Detected type header 'M+MRS+-180 € 12.860 € 14.050 € 15.716 € 16.985 € 12.860 € 14.050 M+MRM+-190 € 15.880 € 17.351 € 19.410 € 20.980 € 15.880 € 17.351' on page 22
+2025-12-04 13:15:42 [INFO] rofa_parser - Detected type header 'MEETING L (2 ZIJDEN GLAS) GESCHIKT VOOR MAX. 8 P. PAVILION PHONEBOOTH+ 01' on page 23
+2025-12-04 13:15:42 [INFO] rofa_parser - Detected type header 'M+PF+-01# € 9.142 € 9.760 € 10.627 € 11.286 € 9.142 € 9.760' on page 23
+2025-12-04 13:15:42 [INFO] rofa_parser - Detected type header 'M+MRL-200 € 19.566 € 20.994 € 22.993 € 24.515 € 19.566 € 20.994' on page 23
+2025-12-04 13:15:42 [INFO] rofa_parser - Detected type header 'MEETING L+ (1 ZIJDE GLAS) GESCHIKT VOOR MAX. 8 P. PAVILION PHONEBOOTH+ 02' on page 23
+2025-12-04 13:15:42 [INFO] rofa_parser - Detected type header 'M+PF+-02# € 9.166 € 9.785 € 10.651 € 11.311 € 9.166 € 9.785' on page 23
+2025-12-04 13:15:42 [INFO] rofa_parser - Detected type header 'M+MRL+-200 € 18.894 € 21.708 € 24.161 € 26.030 € 19.956 € 21.708' on page 23
+2025-12-04 13:15:43 [INFO] rofa_parser - Detected type header 'PAVILION PHONEBOOTH+ 03 PAVILION HYBRID PHONEBOOTH+ 01' on page 24
+2025-12-04 13:15:43 [INFO] rofa_parser - Detected type header 'M+PF+-01# € 10.999 € 11.747 € 12.795 € 13.593 € 10.999 € 11.747' on page 24
+2025-12-04 13:15:43 [INFO] rofa_parser - Detected type header 'M+PF+-03# € 9.233 € 9.852 € 10.717 € 11.377 € 9.233 € 9.852' on page 24
+2025-12-04 13:15:43 [INFO] rofa_parser - Detected type header 'PAVILION PHONEBOOTH+ 04 PAVILION HYBRID PHONEBOOTH+ 02' on page 24
+2025-12-04 13:15:43 [INFO] rofa_parser - Detected type header 'M+PF+-04# € 13.562 € 14.435 € 15.654 € 16.584 € 13.562 € 14.435 M+PF+-02# € 11.096 € 11.844 € 12.892 € 13.690 € 11.096 € 11.844' on page 24
+2025-12-04 13:15:44 [INFO] rofa_parser - Detected type header 'PAVILION HYBRID PHONEBOOTH+ 03 PAVILION HYBRID PHONEBOOTH+ 05' on page 25
+2025-12-04 13:15:44 [INFO] rofa_parser - Detected type header 'M+PF+-05# € 10.445 € 11.184 € 12.219 € 13.009 € 10.445 € 11.184' on page 25
+2025-12-04 13:15:44 [INFO] rofa_parser - Detected type header 'M+PF+-03# € 15.213 € 16.057 € 17.464 € 18.870 € 15.213 € 16.057' on page 25
+2025-12-04 13:15:44 [INFO] rofa_parser - Detected type header 'PAVILION HYBRID PHONEBOOTH+ 04 PAVILION HYBRID PHONEBOOTH+ 06' on page 25
+2025-12-04 13:15:44 [INFO] rofa_parser - Detected type header 'M+PF+-06# € 10.510 € 11.250 € 12.285 € 13.074 € 10.510 € 11.250' on page 25
+2025-12-04 13:15:44 [INFO] rofa_parser - Detected type header 'M+PF+-04# € 18.652 € 19.496 € 20.903 € 22.309 € 18.652 € 19.496' on page 25
+2025-12-04 13:15:45 [INFO] rofa_parser - Detected type header 'PAVILION HYBRID PHONEBOOTH+ 07 PAVILION HYBRID PHONEBOOTH+ 09' on page 26
+2025-12-04 13:15:45 [INFO] rofa_parser - Detected type header 'M+PF+-09# € 12.845 € 13.844 € 15.507 € 17.171 € 12.845 € 13.844' on page 26
+2025-12-04 13:15:45 [INFO] rofa_parser - Detected type header 'M+PF+-07# € 13.931 € 14.638 € 15.816 € 16.994 € 13.931 € 14.638' on page 26
+2025-12-04 13:15:45 [INFO] rofa_parser - Detected type header 'PAVILION HYBRID PHONEBOOTH+ 08 PAVILION FOCUS LARGE 01' on page 26
+2025-12-04 13:15:45 [INFO] rofa_parser - Detected type header 'M+PFL-01# € 17.718 € 18.597 € 19.827 € 20.764 € 17.718 € 18.597' on page 26
+2025-12-04 13:15:45 [INFO] rofa_parser - Detected type header 'M+PF+-08# € 14.074 € 14.854 € 16.156 € 17.457 € 14.074 € 14.854' on page 26
+2025-12-04 13:15:45 [INFO] rofa_parser - Detected type header 'PAVILION FOCUS LARGE 02 PAVILION FOCUS LARGE+ 01' on page 27
+2025-12-04 13:15:45 [INFO] rofa_parser - Detected type header 'M+PFL+-01# € 17.127 € 18.454 € 20.311 € 21.725 € 17.127 € 18.454' on page 27
+2025-12-04 13:15:45 [INFO] rofa_parser - Detected type header 'M+PFL-02# € 21.973 € 23.060 € 24.873 € 26.685 € 21.973 € 23.060' on page 27
+2025-12-04 13:15:45 [INFO] rofa_parser - Detected type header 'PAVILION FOCUS LARGE 03 PAVILION FOCUS LARGE+ 02' on page 27
+2025-12-04 13:15:45 [INFO] rofa_parser - Detected type header 'M+PFL+-02# € 16.887 € 18.213 € 20.070 € 21.485 € 16.887 € 18.213' on page 27
+2025-12-04 13:15:45 [INFO] rofa_parser - Detected type header 'M+PFL-03# € 22.321 € 23.735 € 26.091 € 28.447 € 22.321 € 23.735' on page 27
+2025-12-04 13:15:46 [INFO] rofa_parser - Detected type header 'PAVILION FOCUS LARGE+ 03 PAVILION FOCUS LARGE+ 05' on page 28
+2025-12-04 13:15:46 [INFO] rofa_parser - Detected type header 'M+PFL+-05# € 18.079 € 19.248 € 20.886 € 22.133 € 18.079 € 19.248' on page 28
+2025-12-04 13:15:46 [INFO] rofa_parser - Detected type header 'M+PFL+-03# € 24.711 € 26.589 € 29.217 € 31.221 € 24.711 € 26.589' on page 28
+2025-12-04 13:15:46 [INFO] rofa_parser - Detected type header 'PAVILION FOCUS LARGE+ 06' on page 28
+2025-12-04 13:15:46 [INFO] rofa_parser - Detected type header 'M+PFL+-06# € 19.662 € 20.963 € 22.782 € 24.168 € 19.662 € 20.963' on page 28
+2025-12-04 13:15:46 [INFO] rofa_parser - Detected type header 'M+PFL+-04# € 31.106 € 33.312 € 36.399 € 38.751 € 31.106 € 33.312' on page 28
+2025-12-04 13:15:47 [INFO] rofa_parser - Detected type header 'PAVILION FOCUS LARGE+ 07 PAVILION MEETING SMALL+ 01' on page 29
+2025-12-04 13:15:47 [INFO] rofa_parser - Detected type header 'M+PMS+-01# € 22.202 € 23.831 € 26.111 € 27.849 € 22.202 € 23.831' on page 29
+2025-12-04 13:15:47 [INFO] rofa_parser - Detected type header 'M+PFL+-07# € 15.266 € 16.028 € 17.269 € 18.565 € 15.266 € 16.028' on page 29
+2025-12-04 13:15:47 [INFO] rofa_parser - Detected type header 'PAVILION MEETING SMALL+ 02' on page 29
+2025-12-04 13:15:47 [INFO] rofa_parser - Detected type header 'M+PMS-01# € 29.908 € 31.559 € 34.310 € 37.062 € 29.908 € 31.559 M+PMS+-02# € 29.444 € 31.421 € 34.716 € 38.011 € 29.444 € 31.421' on page 29
+2025-12-04 13:15:48 [INFO] rofa_parser - Detected type header 'PAVILION MEETING MEDIUM 01 PAVILION WERKNIS 02' on page 30
+2025-12-04 13:15:48 [INFO] rofa_parser - Detected type header 'M+PW-02# € 17.142 € 18.229 € 20.042 € 21.854 € 17.142 € 18.229' on page 30
+2025-12-04 13:15:48 [INFO] rofa_parser - Detected type header 'PAVILION WERKNIS 03' on page 30
+2025-12-04 13:15:48 [INFO] rofa_parser - Detected type header 'M+PMM-01# € 32.964 € 34.904 € 38.138 € 41.371 € 32.964 € 34.904' on page 30
+2025-12-04 13:15:48 [INFO] rofa_parser - Detected type header 'M+PW-03# € 25.150 € 26.672 € 29.210 € 31.747 € 25.150 € 26.672' on page 30
+2025-12-04 13:15:48 [INFO] rofa_parser - Detected type header 'M+PW-01# € 9.134 € 9.787 € 10.874 € 11.962 € 9.134 € 9.787' on page 30
+2025-12-04 13:15:49 [INFO] rofa_parser - Detected type header 'PAVILION WERKNIS 04 PAVILION WERKNIS 06' on page 31
+2025-12-04 13:15:49 [INFO] rofa_parser - Detected type header 'M+PW-06# € 8.906 € 10.363 € 12.402 € 13.955 € 8.906 € 10.363' on page 31
+2025-12-04 13:15:49 [INFO] rofa_parser - Detected type header 'M+PW-04# € 28.165 € 29.905 € 32.805 € 35.705 € 28.165 € 29.905' on page 31
+2025-12-04 13:15:49 [INFO] rofa_parser - Detected type header 'PAVILION WERKNIS 05 PAVILION WERKNIS 07' on page 31
+2025-12-04 13:15:49 [INFO] rofa_parser - Detected type header 'M+PW-05# € 5.019 € 5.803 € 6.901 € 7.738 € 5.019 € 5.803' on page 31
+2025-12-04 13:15:49 [INFO] rofa_parser - Detected type header 'M+PW-07# € 11.744 € 13.649 € 16.315 € 18.347 € 11.744 € 13.649' on page 31
+2025-12-04 13:15:50 [INFO] rofa_parser - Detected type header 'PAVILION ROOM IN ROOM 01 PAVILION ROOM IN ROOM 03' on page 32
+2025-12-04 13:15:50 [INFO] rofa_parser - Detected type header 'M+PRIR-01# € 9.519 € 10.846 € 12.704 € 14.118 € 9.519 € 10.846' on page 32
+2025-12-04 13:15:50 [INFO] rofa_parser - Detected type header 'M+PRIR-03# € 12.589 € 13.241 € 14.329 € 15.416 € 12.589 € 13.241' on page 32
+2025-12-04 13:15:50 [INFO] rofa_parser - Detected type header 'PAVILION ROOM IN ROOM 02 PAVILION ROOM IN ROOM 04' on page 32
+2025-12-04 13:15:50 [INFO] rofa_parser - Detected type header 'M+PRIR-04# € 13.594 € 15.472 € 18.100 € 20.104 € 13.594 € 15.472' on page 32
+2025-12-04 13:15:50 [INFO] rofa_parser - Detected type header 'M+PRIR-02# € 11.396 € 12.266 € 13.716 € 15.166 € 11.396 € 12.266' on page 32
+2025-12-04 13:15:51 [INFO] rofa_parser - Detected type header 'PAVILION ROOM IN ROOM 05 PAVILION ROOM IN ROOM 07' on page 33
+2025-12-04 13:15:51 [INFO] rofa_parser - Detected type header 'M+PRIR-05# € 16.531 € 17.728 € 19.721 € 21.715 € 16.531 € 17.728 M+PRIR-07# € 18.320 € 19.190 € 20.640 € 22.090 € 18.320 € 19.190' on page 33
+2025-12-04 13:15:51 [INFO] rofa_parser - Detected type header 'PAVILION ROOM IN ROOM 06 PAVILION ROOM IN ROOM 08' on page 33
+2025-12-04 13:15:51 [INFO] rofa_parser - Detected type header 'M+PRIR-08# € 17.684 € 19.561 € 22.191 € 24.193 € 17.684 € 19.561' on page 33
+2025-12-04 13:15:51 [INFO] rofa_parser - Detected type header 'M+PRIR-06# € 14.856 € 16.270 € 18.626 € 20.982 € 14.856 € 16.270' on page 33
+2025-12-04 13:15:52 [INFO] rofa_parser - Detected type header 'PAVILION ROOM IN ROOM 09 PAVILION VERANDA 02' on page 34
+2025-12-04 13:15:52 [INFO] rofa_parser - Detected type header 'M+PV-02# € 13.167 € 13.746 € 14.710 € 15.674 € 13.167 € 13.746' on page 34
+2025-12-04 13:15:52 [INFO] rofa_parser - Detected type header 'M+PRIR-09# € 20.324 € 21.412 € 23.224 € 25.037 € 20.324 € 21.412' on page 34
+2025-12-04 13:15:52 [INFO] rofa_parser - Detected type header 'PAVILION VERANDA 01 PAVILION VERANDA 03' on page 34
+2025-12-04 13:15:52 [INFO] rofa_parser - Detected type header 'M+PV-01# € 9.269 € 9.848 € 10.812 € 11.776 € 9.269 € 9.848 M+PV-03# € 14.935 € 15.803 € 17.249 € 18.696 € 14.935 € 15.803' on page 34
+2025-12-04 13:15:53 [INFO] rofa_parser - Detected type header 'PAVILION ROOMDIVIDER 01 PAVILION ROOMDIVIDER 03' on page 35
+2025-12-04 13:15:53 [INFO] rofa_parser - Detected type header 'M+PRD-01# € 8.882 € 9.317 € 10.042 € 10.767 € 8.882 € 9.362 M+PRD-03# € 8.896 € 9.331 € 10.056 € 10.781 € 8.896 € 9.331' on page 35
+2025-12-04 13:15:53 [INFO] rofa_parser - Detected type header 'PAVILION ROOMDIVIDER 02' on page 35
+2025-12-04 13:15:53 [INFO] rofa_parser - Detected type header 'M+PRD-02# € 10.557 € 10.774 € 11.137 € 11.499 € 10.557 € 10.774' on page 35
+2025-12-04 13:15:55 [INFO] rofa_parser - Detected type header 'OPTIES EN ACCESSOIRES M+ ROOMS VEELGESTELDE VRAGEN' on page 36
+2025-12-04 13:15:55 [INFO] rofa_parser - Detected type header 'M+A-001 € 406' on page 36
+2025-12-04 13:15:55 [INFO] rofa_parser - Detected type header 'TRANSPORT INHUIZEN EN MONTAGE' on page 36
+2025-12-04 13:15:58 [INFO] rofa_parser - Detected type header 'OVERZICHT MODULAIR KOPPELSYSTEEM M+ WALL - MODULAIRE WAND' on page 38
+2025-12-04 13:15:58 [INFO] rofa_parser - Detected type header 'M+ WALL - MODULAIRE RONDE WAND' on page 38
+2025-12-04 13:15:59 [INFO] rofa_parser - Detected type header 'M+ PANDA STOEL M+ PANDA BANK' on page 40
+2025-12-04 13:15:59 [INFO] rofa_parser - Detected type header 'M+P-130 € 448 € 464 € 492 € 558' on page 40
+2025-12-04 13:15:59 [INFO] rofa_parser - Detected type header 'M+P-110 € 260 € 275 € 303 € 335' on page 40
+2025-12-04 13:15:59 [INFO] rofa_parser - Detected type header 'M+ PANDA BARSTOEL M+ PANDA HOGE BANK' on page 40
+2025-12-04 13:15:59 [INFO] rofa_parser - Detected type header 'M+P-140 € 490 € 505 € 550 € 614' on page 40
+2025-12-04 13:15:59 [INFO] rofa_parser - Detected type header 'M+P-120 € 288 € 305 € 331 € 363' on page 40
+2025-12-04 13:15:59 [INFO] rofa_parser - Detected type header 'M+ PANDA LAGE KRUK' on page 40
+2025-12-04 13:15:59 [INFO] rofa_parser - Detected type header 'M+P-124 € 195 € 201 € 216 € 232' on page 40
+2025-12-04 13:15:59 [INFO] rofa_parser - Detected type header 'M+ PANDA HOGE KRUK' on page 40
+2025-12-04 13:15:59 [INFO] rofa_parser - Detected type header 'M+P-125 € 222 € 230 € 244 € 260' on page 40
+2025-12-04 13:16:01 [INFO] rofa_parser - Detected type header 'M+ TABLE - 4 LEGS - HOOGTE 76 CM M+ TABLE - COLUMN - HOOGTE 75 CM' on page 42
+2025-12-04 13:16:01 [INFO] rofa_parser - Detected type header 'M+ TABLE (ROND) - COLUMN - HOOGTE 75 CM' on page 42
+2025-12-04 13:16:02 [INFO] rofa_parser - Detected type header 'M+ TABLE - 4 LEGS - HOOGTE 105 CM' on page 43
+2025-12-04 13:16:03 [INFO] rofa_parser - Detected type header 'M+ PLANTER AFGEROND M+ PLANTER RECHT' on page 45
+2025-12-04 13:16:04 [INFO] rofa_parser - Detected type header 'M+ PLANTER ROND 450MM M+ PLANTER ROND 900MM' on page 46
+2025-12-04 13:16:04 [INFO] rofa_parser - Detected type header 'M+PLANTER DIVIDER VOOR RADIUS BANKEN' on page 46
+2025-12-04 13:16:06 [INFO] rofa_parser - Detected type header 'FABRICKS WAND' on page 47
+2025-12-04 13:16:07 [INFO] rofa_parser - Detected type header 'FABRICKS - LOSSE ONDERDELEN' on page 48
+2025-12-04 13:16:08 [INFO] rofa_parser - Detected type header 'WANDEN AKOESTISCH' on page 49
+2025-12-04 13:16:08 [INFO] rofa_parser - Detected type header 'DESK UP FLY BY' on page 49
+2025-12-04 13:16:09 [INFO] rofa_parser - Detected type header 'DESK UP' on page 50
+2025-12-04 13:16:09 [INFO] rofa_parser - Detected type header 'DESK UP DESK UP' on page 50
+2025-12-04 13:16:12 [INFO] rofa_parser - Detected type header 'DESK UP' on page 51
+2025-12-04 13:16:12 [INFO] rofa_parser - Detected type header 'DESK UP' on page 51
+2025-12-04 13:16:13 [INFO] rofa_parser - Detected type header 'DESK UP DUO WERKPLEK' on page 52
+2025-12-04 13:16:13 [INFO] rofa_parser - Detected type header 'DESK UP DUO' on page 52
+2025-12-04 13:16:14 [INFO] rofa_parser - Detected type header 'DESK UP' on page 53
+2025-12-04 13:16:14 [INFO] rofa_parser - Detected type header 'DESK UP DUO WERKPLEK DESK UP DUO WERKPLEK' on page 53
+2025-12-04 13:16:16 [INFO] rofa_parser - Detected type header 'DESK UP' on page 54
+2025-12-04 13:16:16 [INFO] rofa_parser - Detected type header 'DESK UP DUO WERKPLEK' on page 54
+2025-12-04 13:16:16 [INFO] rofa_parser - Detected type header 'FLY BY' on page 55
+2025-12-04 13:16:16 [INFO] rofa_parser - Detected type header 'FLY BY' on page 55
+2025-12-04 13:16:17 [INFO] rofa_parser - Detected type header 'FLY BY' on page 56
+2025-12-04 13:16:17 [INFO] rofa_parser - Detected type header 'FLY BY FLY BY' on page 56
+2025-12-04 13:16:18 [INFO] rofa_parser - Detected type header 'FLY BY' on page 57
+2025-12-04 13:16:18 [INFO] rofa_parser - Detected type header 'FLY BY' on page 57
+2025-12-04 13:16:19 [INFO] rofa_parser - Detected type header 'WANDEN ACCESSOIRES' on page 58
+2025-12-04 13:16:19 [INFO] rofa_parser - Detected type header 'BUREAUKLEM' on page 58
+2025-12-04 13:16:19 [INFO] rofa_parser - Detected type header 'A28 B28 C28 KB30Z-9005 / KB50-9005' on page 58
+2025-12-04 13:16:19 [INFO] rofa_parser - Detected type header 'AFWERKING HOEKEN (DESK UP & FLY BY)' on page 58
+2025-12-04 13:16:19 [INFO] rofa_parser - Detected type header 'GOALPOST WAND' on page 59
+2025-12-04 13:16:19 [INFO] rofa_parser - Detected type header 'GOALPOST' on page 59
+2025-12-04 13:16:20 [INFO] rofa_parser - Detected type header 'PACKMAN INCLUSIEF KLEM' on page 60
+2025-12-04 13:16:20 [INFO] rofa_parser - Detected type header 'PACMAN' on page 60
+2025-12-04 13:16:20 [INFO] rofa_parser - Detected type header 'WANDEN AKOESTISCH' on page 61
+2025-12-04 13:16:21 [INFO] rofa_parser - Detected type header 'AKOESTISCH PANEEL OP T-VOET' on page 62
+2025-12-04 13:16:21 [INFO] rofa_parser - Detected type header 'WANDEN OP T-VOET' on page 62
+2025-12-04 13:16:22 [INFO] rofa_parser - Detected type header 'AKOESTISCH RECHT PANEEL OP T-VOET' on page 63
+2025-12-04 13:16:22 [INFO] rofa_parser - Detected type header 'WANDEN OP T-VOET' on page 63
+2025-12-04 13:16:23 [INFO] rofa_parser - Detected type header 'AKOESTISCHE WANDEN VERRIJDBAAR' on page 64
+2025-12-04 13:16:23 [INFO] rofa_parser - Detected type header 'WANDEN VERRIJDBAAR' on page 64
+2025-12-04 13:16:23 [INFO] rofa_parser - Detected type header 'AKOESTISCHE WANDEN VERRIJDBAAR INCLUSIEF WHITEBOARD' on page 65
+2025-12-04 13:16:23 [INFO] rofa_parser - Detected type header 'WANDEN VERRIJDBAAR' on page 65
+2025-12-04 13:16:24 [INFO] rofa_parser - Detected type header 'LOSSE KOPPELWANDEN' on page 66
+2025-12-04 13:16:24 [INFO] rofa_parser - Detected type header 'LOSSE AKOESTISCHE KOPPELWAND LOSSE AKOESTISCHE KOPPELWAND' on page 66
+2025-12-04 13:16:26 [INFO] rofa_parser - Detected type header 'WANDEN ACCESSOIRES' on page 67
+2025-12-04 13:16:26 [INFO] rofa_parser - Detected type header 'MUURBEVESTIGING' on page 67
+2025-12-04 13:16:26 [INFO] rofa_parser - Detected type header 'HOEKELEMENT ROND' on page 67
+2025-12-04 13:16:26 [INFO] rofa_parser - Detected type header 'ROOMDIVIDER' on page 68
+2025-12-04 13:16:27 [INFO] rofa_parser - Detected type header 'L PANEEL 160 X 80 CM (AFMETING WERKPLEK)' on page 69
+2025-12-04 13:16:27 [INFO] rofa_parser - Detected type header 'L PANEEL' on page 69
+2025-12-04 13:16:27 [INFO] rofa_parser - Detected type header 'L PANEEL' on page 70
+2025-12-04 13:16:27 [INFO] rofa_parser - Detected type header 'L PANEEL 160 X 90 CM (AFMETING WERKPLEK) L PANEEL 160 X 100 CM (AFMETING WERKPLEK)' on page 70
+2025-12-04 13:16:28 [INFO] rofa_parser - Detected type header 'L PANEEL' on page 71
+2025-12-04 13:16:28 [INFO] rofa_parser - Detected type header 'L PANEEL 180 X 80 CM (AFMETING WERKPLEK) L PANEEL 180 X 90 CM (AFMETING WERKPLEK)' on page 71
+2025-12-04 13:16:29 [INFO] rofa_parser - Detected type header 'L PANEEL' on page 72
+2025-12-04 13:16:29 [INFO] rofa_parser - Detected type header 'L PANEEL 180 X 100 CM (AFMETING WERKPLEK) L PANEEL 200 X 80 CM (AFMETING WERKPLEK)' on page 72
+2025-12-04 13:16:30 [INFO] rofa_parser - Detected type header 'L PANEEL' on page 73
+2025-12-04 13:16:30 [INFO] rofa_parser - Detected type header 'L PANEEL 200 X 90 CM (AFMETING WERKPLEK) L PANEEL 200 X 100 CM (AFMETING WERKPLEK)' on page 73
+2025-12-04 13:16:30 [INFO] rofa_parser - Detected type header 'T PANEEL 160 CM' on page 74
+2025-12-04 13:16:30 [INFO] rofa_parser - Detected type header 'T PANEEL' on page 74
+2025-12-04 13:16:31 [INFO] rofa_parser - Detected type header 'T PANEEL' on page 75
+2025-12-04 13:16:31 [INFO] rofa_parser - Detected type header 'T PANEEL 180 CM T PANEEL 200 CM' on page 75
+2025-12-04 13:16:32 [INFO] rofa_parser - Switched category to 'pag. 72-75' at page 76
+2025-12-04 13:16:32 [INFO] rofa_parser - Detected type header 'X PANEEL 160 CM' on page 76
+2025-12-04 13:16:32 [INFO] rofa_parser - Detected type header 'X PANEEL' on page 76
+2025-12-04 13:16:33 [INFO] rofa_parser - Detected type header 'X PANEEL' on page 77
+2025-12-04 13:16:33 [INFO] rofa_parser - Detected type header 'X PANEEL 180 CM X PANEEL 200 CM' on page 77
+2025-12-04 13:16:34 [INFO] rofa_parser - Detected type header 'H OPSTELLING 120 CM' on page 78
+2025-12-04 13:16:34 [INFO] rofa_parser - Detected type header 'H PANEEL' on page 78
+2025-12-04 13:16:35 [INFO] rofa_parser - Detected type header 'H PANEEL' on page 79
+2025-12-04 13:16:35 [INFO] rofa_parser - Detected type header 'H OPSTELLING 140 CM H OPSTELLING 160 CM' on page 79
+2025-12-04 13:16:35 [INFO] rofa_parser - Detected type header 'H PANEEL' on page 80
+2025-12-04 13:16:35 [INFO] rofa_parser - Detected type header 'H OPSTELLING 180 AANBOUW H OPSTELLING 80 CM' on page 80
+2025-12-04 13:16:36 [INFO] rofa_parser - Detected type header 'H PANEEL' on page 81
+2025-12-04 13:16:36 [INFO] rofa_parser - Detected type header 'AANBOUW H OPSTELLING 90 CM' on page 81
+2025-12-04 13:16:37 [INFO] rofa_parser - Detected type header 'H OPSTELLING 120 CM (OPEN)' on page 82
+2025-12-04 13:16:37 [INFO] rofa_parser - Detected type header 'H PANEEL - OPEN' on page 82
+2025-12-04 13:16:38 [INFO] rofa_parser - Detected type header 'H PANEEL - OPEN' on page 83
+2025-12-04 13:16:38 [INFO] rofa_parser - Detected type header 'H OPSTELLING 140 CM (OPEN) H OPSTELLING 160 CM (OPEN)' on page 83
+2025-12-04 13:16:38 [INFO] rofa_parser - Detected type header 'H PANEEL - OPEN' on page 84
+2025-12-04 13:16:38 [INFO] rofa_parser - Detected type header 'H OPSTELLING 180 CM (OPEN) AANBOUW H OPSTELLING 80 CM (OPEN)' on page 84
+2025-12-04 13:16:40 [INFO] rofa_parser - Detected type header 'H PANEEL - OPEN' on page 85
+2025-12-04 13:16:40 [INFO] rofa_parser - Detected type header 'AANBOUW H OPSTELLING 90 CM (OPEN)' on page 85
+2025-12-04 13:16:41 [INFO] rofa_parser - Detected type header 'U OPSTELLING 120 CM' on page 86
+2025-12-04 13:16:41 [INFO] rofa_parser - Detected type header 'U PANEEL' on page 86
+2025-12-04 13:16:41 [INFO] rofa_parser - Detected type header 'U PANEEL' on page 87
+2025-12-04 13:16:41 [INFO] rofa_parser - Detected type header 'U OPSTELLING 140 CM U OPSTELLING 160 CM' on page 87
+2025-12-04 13:16:42 [INFO] rofa_parser - Detected type header 'U PANEEL' on page 88
+2025-12-04 13:16:42 [INFO] rofa_parser - Detected type header 'U OPSTELLING 180 CM' on page 88
+2025-12-04 13:16:43 [INFO] rofa_parser - Detected type header 'U PANEEL - OPEN' on page 89
+2025-12-04 13:16:43 [INFO] rofa_parser - Detected type header 'U OPSTELLING 120 CM (OPEN)' on page 89
+2025-12-04 13:16:43 [INFO] rofa_parser - Detected type header 'U PANEEL - OPEN' on page 89
+2025-12-04 13:16:43 [INFO] rofa_parser - Detected type header 'U PANEEL - OPEN' on page 90
+2025-12-04 13:16:43 [INFO] rofa_parser - Detected type header 'U OPSTELLING 140 CM (OPEN) U OPSTELLING 160 CM (OPEN)' on page 90
+2025-12-04 13:16:45 [INFO] rofa_parser - Detected type header 'U PANEEL - OPEN' on page 91
+2025-12-04 13:16:45 [INFO] rofa_parser - Detected type header 'U OPSTELLING 180 CM (OPEN)' on page 91
+2025-12-04 13:16:45 [INFO] rofa_parser - Switched category to 'pag. 86-91' at page 92
+2025-12-04 13:16:45 [INFO] rofa_parser - Detected type header 'KABELDOORVOER' on page 92
+2025-12-04 13:16:45 [INFO] rofa_parser - Detected type header 'KABELDOORVOER' on page 92
+2025-12-04 13:16:46 [INFO] rofa_parser - Detected type header 'TELEFOONCEL STAAND' on page 93
+2025-12-04 13:16:46 [INFO] rofa_parser - Detected type header 'TELEFOONCEL RECHTHOEK' on page 93
+2025-12-04 13:16:46 [INFO] rofa_parser - Detected type header 'TELEFOONCEL ROND' on page 93
+2025-12-04 13:16:46 [INFO] rofa_parser - Detected type header 'TELEFOONCEL HANGEND' on page 94
+2025-12-04 13:16:46 [INFO] rofa_parser - Detected type header 'TELEFOONCEL VIERKANTE HOEKEN' on page 94
+2025-12-04 13:16:46 [INFO] rofa_parser - Detected type header 'TELEFOONCEL RONDE HOEKEN' on page 94
+2025-12-04 13:16:46 [INFO] rofa_parser - Detected type header 'VIERKANTE OF RECHTE HOEKEN' on page 94
+2025-12-04 13:16:47 [INFO] rofa_parser - Detected type header 'AKOESTISCH WANDPANEEL' on page 95
+2025-12-04 13:16:47 [INFO] rofa_parser - Detected type header 'AKOESTISCH WANDPANEEL' on page 95
+2025-12-04 13:16:48 [INFO] rofa_parser - Detected type header 'BACK PANELS' on page 96
+2025-12-04 13:16:48 [INFO] rofa_parser - Detected type header 'BACK PANEL T.B.V. KAST - RECHTHOEK' on page 96
+2025-12-04 13:16:49 [INFO] rofa_parser - Detected type header 'AKOESTIEKA' on page 97
+2025-12-04 13:16:49 [INFO] rofa_parser - Detected type header 'AKOESTISCH PLAFOND PANEEL' on page 97
+2025-12-04 13:16:49 [INFO] rofa_parser - Detected type header 'AP-9400-# Ø100 3 2600 € 134 € 117' on page 97
+2025-12-04 13:16:49 [INFO] rofa_parser - Detected type header 'BP-9401-# Ø120 3 3669 € 141 € 123' on page 97
+2025-12-04 13:16:49 [INFO] rofa_parser - Detected type header 'BP-9402-# Ø150 3 5850 € 178 -' on page 97
+2025-12-04 13:16:49 [INFO] rofa_parser - Detected type header 'BP-9403-# 120-120 4 3744 € 143 -' on page 97
+2025-12-04 13:16:49 [INFO] rofa_parser - Detected type header 'BP-9305-# 240-120 6 7490 € 212 -' on page 97
+2025-12-04 13:16:49 [INFO] rofa_parser - Detected type header 'TRIBUNE ZITELEMENTEN' on page 98
+2025-12-04 13:16:50 [INFO] rofa_parser - Detected type header 'TRIBUNE BANK' on page 99
+2025-12-04 13:16:50 [INFO] rofa_parser - Detected type header 'T-1001-# 90 € 628 € 794 € 893 € 987 € 447' on page 99
+2025-12-04 13:16:50 [INFO] rofa_parser - Detected type header 'T-1002-# 90 € 638 € 809 € 896 € 992 € 455' on page 99
+2025-12-04 13:16:50 [INFO] rofa_parser - Detected type header 'T-1003-# 100 € 794 € 964 € 1.086 € 1.188 € 567' on page 99
+2025-12-04 13:16:50 [INFO] rofa_parser - Detected type header 'T-1004-# 100 € 794 € 964 € 1.086 € 1.188 € 567' on page 99
+2025-12-04 13:16:50 [INFO] rofa_parser - Detected type header 'BASE BANK' on page 100
+2025-12-04 13:16:50 [INFO] rofa_parser - Detected type header 'TYPE ONDERSTEL' on page 101
+2025-12-04 13:16:50 [INFO] rofa_parser - Detected type header 'AANZITZIJDE VERJONGD - PLINT 5 CM HOOG' on page 101
+2025-12-04 13:16:50 [INFO] rofa_parser - Detected type header 'PLINT 5 CM HOOG BANKEN VERRIJDBAAR - ONDERSTEL METAAL ANTRACIET' on page 101
+2025-12-04 13:16:51 [INFO] rofa_parser - Detected type header 'BASE BANK' on page 102
+2025-12-04 13:16:51 [INFO] rofa_parser - Detected type header 'BASE BANK' on page 102
+2025-12-04 13:16:51 [INFO] rofa_parser - Detected type header 'HOEK BASE BANK' on page 102
+2025-12-04 13:16:52 [INFO] rofa_parser - Detected type header 'BASE BANK' on page 103
+2025-12-04 13:16:52 [INFO] rofa_parser - Detected type header 'BASE BANK' on page 103
+2025-12-04 13:16:52 [INFO] rofa_parser - Detected type header 'BASE BANK' on page 103
+2025-12-04 13:16:52 [INFO] rofa_parser - Detected type header 'BASE BANK DUBBELE UITVOERING' on page 104
+2025-12-04 13:16:53 [INFO] rofa_parser - Detected type header 'BASE BANK' on page 105
+2025-12-04 13:16:53 [INFO] rofa_parser - Detected type header 'BASE BANK' on page 105
+2025-12-04 13:16:53 [INFO] rofa_parser - Detected type header 'HOEK BASE BANK' on page 105
+2025-12-04 13:16:53 [INFO] rofa_parser - Detected type header 'BASE BANK DUBBELE UITVOERING' on page 106
+2025-12-04 13:16:54 [INFO] rofa_parser - Detected type header 'BASE BANK' on page 107
+2025-12-04 13:16:54 [INFO] rofa_parser - Detected type header 'BASE BANK' on page 107
+2025-12-04 13:16:54 [INFO] rofa_parser - Detected type header 'HOEK BASE BANK' on page 107
+2025-12-04 13:16:55 [INFO] rofa_parser - Detected type header 'BASE BANK DUBBELE UITVOERING' on page 108
+2025-12-04 13:16:55 [INFO] rofa_parser - Detected type header 'BASE BANK' on page 109
+2025-12-04 13:16:55 [INFO] rofa_parser - Detected type header 'BASE BANK' on page 109
+2025-12-04 13:16:55 [INFO] rofa_parser - Detected type header 'HOEK BASE BANK' on page 109
+2025-12-04 13:16:56 [INFO] rofa_parser - Detected type header 'BASE BANK DUBBELE UITVOERING' on page 110
+2025-12-04 13:16:57 [INFO] rofa_parser - Detected type header 'BASE BANK' on page 111
+2025-12-04 13:16:57 [INFO] rofa_parser - Detected type header 'BASE BANK WANG/ZIJPANEEL - HALF GESLOTEN ARMLEGGER' on page 111
+2025-12-04 13:16:57 [INFO] rofa_parser - Detected type header 'BASE BANK WANG/ZIJPANEEL - GESLOTEN' on page 111
+2025-12-04 13:16:57 [INFO] rofa_parser - Detected type header 'NISBANK' on page 112
+2025-12-04 13:16:58 [INFO] rofa_parser - Detected type header 'NISBANK' on page 113
+2025-12-04 13:16:58 [INFO] rofa_parser - Detected type header 'NISBANK' on page 113
+2025-12-04 13:16:58 [INFO] rofa_parser - Switched category to 'pag. 108-113' at page 114
+2025-12-04 13:16:58 [INFO] rofa_parser - Detected type header 'NISBANK' on page 114
+2025-12-04 13:16:58 [INFO] rofa_parser - Detected type header 'NISBANK NISBANK - TUSSENPANEEL' on page 114
+2025-12-04 13:16:58 [INFO] rofa_parser - Detected type header 'TUSSENPANEEL MET 2X STROOM, 2X USB EN TAFEL' on page 114
+2025-12-04 13:16:58 [INFO] rofa_parser - Detected type header 'TUSSENPANEEL MET 4X STROOM, 2X USB, 2X HDMI EN TAFEL' on page 114
+2025-12-04 13:16:59 [INFO] rofa_parser - Detected type header 'RADIUS BANK' on page 115
+2025-12-04 13:17:00 [INFO] rofa_parser - Detected type header 'RADIUS BANK' on page 116
+2025-12-04 13:17:00 [INFO] rofa_parser - Detected type header 'RADIUS BANK 220 BINNEN RADIUS BANK 495 BOCHT BUITEN' on page 116
+2025-12-04 13:17:00 [INFO] rofa_parser - Detected type header 'RADIUS BANK BOCHT ZONDER RUG' on page 116
+2025-12-04 13:17:00 [INFO] rofa_parser - Detected type header 'BR-3006-# RADIUSBANK49.5_' on page 116
+2025-12-04 13:17:00 [INFO] rofa_parser - Detected type header 'RADIUS BANK 115 BOCHT LINKS' on page 116
+2025-12-04 13:17:00 [INFO] rofa_parser - Detected type header 'RADIUS BANK 115 BOCHT RECHTS' on page 116
+2025-12-04 13:17:02 [INFO] rofa_parser - Detected type header 'RADIUS BANK' on page 117
+2025-12-04 13:17:02 [INFO] rofa_parser - Detected type header 'RADIUS BANK RECHT RADIUS BANK SET MET TAFEL' on page 117
+2025-12-04 13:17:02 [INFO] rofa_parser - Detected type header 'RADIUS BANK SET ROND' on page 117
+2025-12-04 13:17:02 [INFO] rofa_parser - Detected type header 'ANTISLIP DOPJE' on page 117
+2025-12-04 13:17:02 [INFO] rofa_parser - Detected type header 'BR-3090 € 22' on page 117
+2025-12-04 13:17:02 [INFO] rofa_parser - Detected type header 'ENTREE WACHTBANKEN' on page 118
+2025-12-04 13:17:03 [INFO] rofa_parser - Detected type header 'ENTREE WACHTBANKEN' on page 119
+2025-12-04 13:17:03 [INFO] rofa_parser - Detected type header 'ENTREE WACHTBANKEN - OPEN ONDERSTEL' on page 119
+2025-12-04 13:17:03 [INFO] rofa_parser - Detected type header 'ENTREE WACHTBANKEN' on page 120
+2025-12-04 13:17:03 [INFO] rofa_parser - Detected type header 'ENTREE WACHTBANKEN - OPEN ONDERSTEL' on page 120
+2025-12-04 13:17:04 [INFO] rofa_parser - Detected type header 'BANKEN - ACCESSOIRES' on page 121
+2025-12-04 13:17:04 [INFO] rofa_parser - Detected type header 'ELECTRA' on page 121
+2025-12-04 13:17:04 [INFO] rofa_parser - Detected type header 'KUSSEN NONCHALANCE' on page 121
+2025-12-04 13:17:05 [INFO] rofa_parser - Detected type header 'HOCKER' on page 122
+2025-12-04 13:17:05 [INFO] rofa_parser - Detected type header 'HOCKER' on page 122
+2025-12-04 13:17:05 [INFO] rofa_parser - Detected type header 'POEFEN' on page 123
+2025-12-04 13:17:06 [INFO] rofa_parser - Detected type header 'POEFEN' on page 124
+2025-12-04 13:17:06 [INFO] rofa_parser - Detected type header 'TWEEPERSOONS POEF' on page 124
+2025-12-04 13:17:06 [INFO] rofa_parser - Detected type header 'POEFEN' on page 125
+2025-12-04 13:17:06 [INFO] rofa_parser - Detected type header 'POEF ROND' on page 125
+2025-12-04 13:17:06 [INFO] rofa_parser - Detected type header 'POEF ROND XL' on page 125
+2025-12-04 13:17:06 [INFO] rofa_parser - Detected type header 'BOLLE POEF' on page 125
+2025-12-04 13:17:07 [INFO] rofa_parser - Detected type header 'COATED BY ROFA' on page 126
+2025-12-04 13:17:07 [INFO] rofa_parser - Detected type header 'COATED BY ROFA' on page 127
+2025-12-04 13:17:07 [INFO] rofa_parser - Detected type header 'BASIC SERIE SQUARED SERIE' on page 127
+2025-12-04 13:17:07 [INFO] rofa_parser - Detected type header 'BASIC SERIE - ZONDER ARMLEGGERS' on page 127
+2025-12-04 13:17:08 [INFO] rofa_parser - Detected type header 'COATED BY ROFA' on page 128
+2025-12-04 13:17:08 [INFO] rofa_parser - Detected type header 'COATED POEFEN EN HOCKERS ELEMENTS BY ROFA' on page 128
+2025-12-04 13:17:08 [INFO] rofa_parser - Detected type header 'STOELEN STOELEN' on page 129
+2025-12-04 13:17:10 [INFO] rofa_parser - Detected type header 'TYPEN ONDERSTELLEN TYPEN ONDERSTELLEN' on page 130
+2025-12-04 13:17:10 [INFO] rofa_parser - Detected type header 'BAILA HIGH BAILA LOW' on page 131
+2025-12-04 13:17:10 [INFO] rofa_parser - Detected type header 'BAILA HIGH BAILA LOW' on page 131
+2025-12-04 13:17:10 [INFO] rofa_parser - Detected type header 'BZ-9120-# € 353 € 391 € 443 € 483 BZ-9130-# € 335 € 370 € 419 € 454' on page 131
+2025-12-04 13:17:10 [INFO] rofa_parser - Detected type header 'BZ-9121-# € 318 € 356 € 408 € 448 BZ-9131-# € 300 € 335 € 384 € 422' on page 131
+2025-12-04 13:17:10 [INFO] rofa_parser - Detected type header 'BZ-9122-# € 323 € 361 € 413 € 453 BZ-9132-# € 312 € 346 € 396 € 432' on page 131
+2025-12-04 13:17:10 [INFO] rofa_parser - Detected type header 'BZ-9123-# € 333 € 368 € 421 € 461 BZ-9133-# € 314 € 347 € 397 € 434' on page 131
+2025-12-04 13:17:10 [INFO] rofa_parser - Detected type header 'BZ-9124-# € 333 € 368 € 421 € 461 BZ-9134-# € 314 € 347 € 397 € 434' on page 131
+2025-12-04 13:17:10 [INFO] rofa_parser - Detected type header 'L17 P10 P13 R10 L17 P10 R6 R10' on page 131
+2025-12-04 13:17:11 [INFO] rofa_parser - Detected type header 'BAILA LOUNGE HIGH BOLERO' on page 132
+2025-12-04 13:17:11 [INFO] rofa_parser - Detected type header 'BAILA LOUNGE HIGH BOLERO' on page 132
+2025-12-04 13:17:11 [INFO] rofa_parser - Detected type header 'BZ-9141-# € 475 € 527 € 600 € 655 BZ-9511-# € 343 € 377 € 423 € 457' on page 132
+2025-12-04 13:17:11 [INFO] rofa_parser - Detected type header 'BZ-9512-# € 309 € 343 € 389 € 425' on page 132
+2025-12-04 13:17:11 [INFO] rofa_parser - Detected type header 'BZ-9513-# € 326 € 360 € 405 € 441' on page 132
+2025-12-04 13:17:11 [INFO] rofa_parser - Detected type header 'BZ-9515-# € 297 € 329 € 377 € 411' on page 132
+2025-12-04 13:17:11 [INFO] rofa_parser - Detected type header 'BZ-9517-# € 326 € 360 € 405 € 441' on page 132
+2025-12-04 13:17:11 [INFO] rofa_parser - Detected type header 'BAILA LOUNGE LOW' on page 132
+2025-12-04 13:17:11 [INFO] rofa_parser - Detected type header 'S5 R1 R6 R10 P10 L7 C4' on page 132
+2025-12-04 13:17:11 [INFO] rofa_parser - Detected type header 'BAILA LOUNGE LOW' on page 132
+2025-12-04 13:17:11 [INFO] rofa_parser - Detected type header 'BZ-9151-# € 448 € 497 € 566 € 617' on page 132
+2025-12-04 13:17:11 [INFO] rofa_parser - Detected type header 'L21 R7' on page 132
+2025-12-04 13:17:12 [INFO] rofa_parser - Detected type header 'CALYPSO CONGA' on page 133
+2025-12-04 13:17:12 [INFO] rofa_parser - Detected type header 'CALYPSO CONGA' on page 133
+2025-12-04 13:17:12 [INFO] rofa_parser - Detected type header 'BZ-9090-# € 502 € 548 € 615 € 667 BZ-9300-# € 435 € 466 € 508 € 541' on page 133
+2025-12-04 13:17:12 [INFO] rofa_parser - Detected type header 'BZ-9091-# € 543 € 591 € 657 € 709 BZ-9303-# € 397 € 428 € 471 € 503' on page 133
+2025-12-04 13:17:12 [INFO] rofa_parser - Detected type header 'BZ-9092-# € 521 € 569 € 635 € 685 BZ-9304-# € 408 € 439 € 482 € 515' on page 133
+2025-12-04 13:17:12 [INFO] rofa_parser - Detected type header 'BZ-9093-# € 537 € 586 € 652 € 701 BZ-9305-# € 437 € 468 € 510 € 543' on page 133
+2025-12-04 13:17:12 [INFO] rofa_parser - Detected type header 'BZ-9094-# € 461 € 508 € 575 € 627 BZ-9306-# € 433 € 464 € 506 € 539' on page 133
+2025-12-04 13:17:12 [INFO] rofa_parser - Detected type header 'BZ-9095-# € 571 € 618 € 685 € 735 BZ-9307-# € 394 € 425 € 468 € 500' on page 133
+2025-12-04 13:17:12 [INFO] rofa_parser - Detected type header 'BZ-9096-# € 502 € 548 € 615 € 667' on page 133
+2025-12-04 13:17:12 [INFO] rofa_parser - Detected type header 'BZ-9309-# € 394 € 425 € 468 € 500' on page 133
+2025-12-04 13:17:12 [INFO] rofa_parser - Detected type header 'L40 D9 R7 R13 S11 R11 P20' on page 133
+2025-12-04 13:17:12 [INFO] rofa_parser - Detected type header 'L17 P13 P30 R1 R3 R10 R16 C4' on page 133
+2025-12-04 13:17:13 [INFO] rofa_parser - Detected type header 'CONGA LOUNGE DANZA' on page 134
+2025-12-04 13:17:13 [INFO] rofa_parser - Detected type header 'CONGA LOUNGE DANZA' on page 134
+2025-12-04 13:17:13 [INFO] rofa_parser - Detected type header 'BZ-9310-# € 567 € 612 € 677 € 726 BZ-9901-# € 676 € 746 € 842 € 917' on page 134
+2025-12-04 13:17:13 [INFO] rofa_parser - Detected type header 'BZ-9902-# € 618 € 686 € 782 € 857' on page 134
+2025-12-04 13:17:13 [INFO] rofa_parser - Detected type header 'BZ-9312-# € 560 € 606 € 671 € 720' on page 134
+2025-12-04 13:17:13 [INFO] rofa_parser - Detected type header 'BZ-9313-# € 519 € 565 € 629 € 678' on page 134
+2025-12-04 13:17:13 [INFO] rofa_parser - Detected type header 'BZ-9314-# € 579 € 625 € 689 € 738' on page 134
+2025-12-04 13:17:13 [INFO] rofa_parser - Detected type header 'BZ-9315-# € 515 € 560 € 625 € 674' on page 134
+2025-12-04 13:17:13 [INFO] rofa_parser - Detected type header 'L21 L30 L31 P29 R13 S7' on page 134
+2025-12-04 13:17:13 [INFO] rofa_parser - Detected type header 'FLAMENCO FLAMENCO LOUNGE' on page 135
+2025-12-04 13:17:13 [INFO] rofa_parser - Detected type header 'FLAMENCO FLAMENCO LOUNGE' on page 135
+2025-12-04 13:17:13 [INFO] rofa_parser - Detected type header 'BZ-9103-# € 300 € 335 € 384 € 422 BZ-9112-# € 448 € 497 € 566 € 617' on page 135
+2025-12-04 13:17:13 [INFO] rofa_parser - Detected type header 'BZ-9105-# € 312 € 346 € 396 € 432' on page 135
+2025-12-04 13:17:13 [INFO] rofa_parser - Detected type header 'BZ-9106-# € 314 € 347 € 397 € 434' on page 135
+2025-12-04 13:17:13 [INFO] rofa_parser - Detected type header 'L30 L21 R7' on page 135
+2025-12-04 13:17:13 [INFO] rofa_parser - Detected type header 'BZ-9108-# € 345 € 380 € 429 € 467' on page 135
+2025-12-04 13:17:13 [INFO] rofa_parser - Detected type header 'BZ-9109-# € 314 € 347 € 397 € 434' on page 135
+2025-12-04 13:17:13 [INFO] rofa_parser - Detected type header 'S5 R3 P10 R6 L7 R1 C4' on page 135
+2025-12-04 13:17:14 [INFO] rofa_parser - Detected type header 'JIVE MERENGUE' on page 136
+2025-12-04 13:17:14 [INFO] rofa_parser - Detected type header 'JIVE MERENGUE' on page 136
+2025-12-04 13:17:14 [INFO] rofa_parser - Detected type header 'BZ-9003-# € 368 € 406 € 458 € 499 BZ-9910-# € 728 € 800 € 899 € 976' on page 136
+2025-12-04 13:17:14 [INFO] rofa_parser - Detected type header 'BZ-9005-# € 377 € 413 € 467 € 507 BZ-9912-# € 680 € 714 € 815 € 892' on page 136
+2025-12-04 13:17:14 [INFO] rofa_parser - Detected type header 'BZ-9006-# € 383 € 422 € 473 € 514 BZ-9913-# € 704 € 776 € 876 € 951' on page 136
+2025-12-04 13:17:14 [INFO] rofa_parser - Detected type header 'BZ-9007-# € 384 € 423 € 474 € 515' on page 136
+2025-12-04 13:17:14 [INFO] rofa_parser - Detected type header 'BZ-9008-# € 417 € 454 € 507 € 546' on page 136
+2025-12-04 13:17:14 [INFO] rofa_parser - Detected type header 'L34 L31 S7 R13' on page 136
+2025-12-04 13:17:14 [INFO] rofa_parser - Detected type header 'GL R3 P10 P13 R6 R10 R1' on page 136
+2025-12-04 13:17:15 [INFO] rofa_parser - Detected type header 'SALSA SAMBA DUO HIGH' on page 137
+2025-12-04 13:17:15 [INFO] rofa_parser - Detected type header 'SALSA SAMBA DUO HIGH' on page 137
+2025-12-04 13:17:15 [INFO] rofa_parser - Detected type header 'BZ-9601-# L14 HOUTEN 4-POOT € 709 € 769 € 853 € 917 BZ-9972-# € 956 € 1.055 € 1.191 € 1.296' on page 137
+2025-12-04 13:17:15 [INFO] rofa_parser - Detected type header 'BZ-9603-# € 719 € 779 € 863 € 927' on page 137
+2025-12-04 13:17:15 [INFO] rofa_parser - Detected type header 'L41 S10' on page 137
+2025-12-04 13:17:15 [INFO] rofa_parser - Detected type header 'S7 L14 L21 R7' on page 137
+2025-12-04 13:17:15 [INFO] rofa_parser - Detected type header 'SAMBA DUO LOW' on page 137
+2025-12-04 13:17:15 [INFO] rofa_parser - Detected type header 'SAMBA DUO LOW' on page 137
+2025-12-04 13:17:15 [INFO] rofa_parser - Detected type header 'BZ-9982-# € 810 € 898 € 1.022 € 1.116' on page 137
+2025-12-04 13:17:15 [INFO] rofa_parser - Detected type header 'L41 S10' on page 137
+2025-12-04 13:17:16 [INFO] rofa_parser - Detected type header 'SAMBA HIGH SAMBA LITTLE' on page 138
+2025-12-04 13:17:16 [INFO] rofa_parser - Detected type header 'SAMBA HIGH SAMBA LITTLE' on page 138
+2025-12-04 13:17:16 [INFO] rofa_parser - Detected type header 'BZ-9941-# € 630 € 690 € 776 € 841 BZ-9961-# € 338 € 377 € 428 € 469' on page 138
+2025-12-04 13:17:16 [INFO] rofa_parser - Detected type header 'BZ-9942-# € 607 € 669 € 753 € 819 BZ-9962-# € 376 € 412 € 465 € 504' on page 138
+2025-12-04 13:17:16 [INFO] rofa_parser - Detected type header 'BZ-9943-# € 630 € 690 € 776 € 841 BZ-9963-# € 317 € 353 € 405 € 446' on page 138
+2025-12-04 13:17:16 [INFO] rofa_parser - Detected type header 'BZ-9944-# € 563 € 623 € 707 € 774 BZ-9964-# € 344 € 382 € 434 € 473' on page 138
+2025-12-04 13:17:16 [INFO] rofa_parser - Detected type header 'BZ-9945-# € 608 € 670 € 755 € 820 BZ-9965-# € 390 € 428 € 480 € 521' on page 138
+2025-12-04 13:17:16 [INFO] rofa_parser - Detected type header 'BZ-9967-# € 334 € 372 € 424 € 465' on page 138
+2025-12-04 13:17:16 [INFO] rofa_parser - Detected type header 'L10 D9 R7 R13 S7 P19 BZ-9968-# € 338 € 377 € 428 € 469' on page 138
+2025-12-04 13:17:16 [INFO] rofa_parser - Detected type header 'L7 R10 R1 S5 R6 R15 R16 P10 C4' on page 138
+2025-12-04 13:17:16 [INFO] rofa_parser - Detected type header 'SAMBA LOW SOLO' on page 139
+2025-12-04 13:17:16 [INFO] rofa_parser - Detected type header 'SAMBA LOW SOLO' on page 139
+2025-12-04 13:17:16 [INFO] rofa_parser - Detected type header 'BZ-9931-# € 493 € 541 € 607 € 658 BZ-9701-# € 765 € 839 € 943 € 1.023' on page 139
+2025-12-04 13:17:16 [INFO] rofa_parser - Detected type header 'BZ-9932-# € 473 € 521 € 588 € 637' on page 139
+2025-12-04 13:17:16 [INFO] rofa_parser - Detected type header 'BZ-9933-# € 493 € 541 € 607 € 658' on page 139
+2025-12-04 13:17:16 [INFO] rofa_parser - Detected type header 'BZ-9934-# € 426 € 473 € 540 € 591' on page 139
+2025-12-04 13:17:16 [INFO] rofa_parser - Detected type header 'BZ-9935-# € 474 € 522 € 589 € 639' on page 139
+2025-12-04 13:17:16 [INFO] rofa_parser - Detected type header 'SOLO VOETENBANK' on page 139
+2025-12-04 13:17:16 [INFO] rofa_parser - Detected type header 'L10 D9 R7 R13 S7 P19' on page 139
+2025-12-04 13:17:16 [INFO] rofa_parser - Detected type header 'SOLO VOETENBANK' on page 139
+2025-12-04 13:17:16 [INFO] rofa_parser - Detected type header 'BZ-9801-# € 299 € 322 € 356 € 380' on page 139
+2025-12-04 13:17:16 [INFO] rofa_parser - Detected type header 'L11 R14' on page 139
+2025-12-04 13:17:17 [INFO] rofa_parser - Detected type header 'SWING SWING SENZA' on page 140
+2025-12-04 13:17:17 [INFO] rofa_parser - Detected type header 'SWING SWING SENZA' on page 140
+2025-12-04 13:17:17 [INFO] rofa_parser - Detected type header 'BZ-9920-# € 267 € 291 € 324 € 349 BZ-9010-# € 286 € 305 € 334 € 357' on page 140
+2025-12-04 13:17:17 [INFO] rofa_parser - Detected type header 'BZ-9011-# € 237 € 257 € 287 € 307' on page 140
+2025-12-04 13:17:17 [INFO] rofa_parser - Detected type header 'BZ-9923-# € 291 € 316 € 349 € 374 BZ-9013-# € 309 € 329 € 359 € 380' on page 140
+2025-12-04 13:17:17 [INFO] rofa_parser - Detected type header 'BZ-9924-# € 281 € 303 € 336 € 363 BZ-9014-# € 262 € 283 € 311 € 331' on page 140
+2025-12-04 13:17:17 [INFO] rofa_parser - Detected type header 'BZ-9925-# € 318 € 341 € 374 € 399 BZ-9015-# € 250 € 270 € 299 € 321' on page 140
+2025-12-04 13:17:17 [INFO] rofa_parser - Detected type header 'BZ-9927-# € 287 € 311 € 343 € 369 BZ-9016-# € 288 € 308 € 336 € 359' on page 140
+2025-12-04 13:17:17 [INFO] rofa_parser - Detected type header 'BZ-9928-# € 257 € 281 € 314 € 338 BZ-9018-# € 255 € 275 € 303 € 326' on page 140
+2025-12-04 13:17:17 [INFO] rofa_parser - Detected type header 'BZ-9929-# € 291 € 316 € 349 € 374 BZ-9019-# € 258 € 277 € 305 € 327' on page 140
+2025-12-04 13:17:17 [INFO] rofa_parser - Detected type header 'BZ-9020-# € 227 € 246 € 275 € 297' on page 140
+2025-12-04 13:17:17 [INFO] rofa_parser - Detected type header 'BZ-9022-# € 284 € 303 € 331 € 353' on page 140
+2025-12-04 13:17:17 [INFO] rofa_parser - Detected type header 'BZ-9023-# € 319 € 338 € 367 € 388' on page 140
+2025-12-04 13:17:17 [INFO] rofa_parser - Detected type header 'BZ-9024-# € 262 € 283 € 311 € 331' on page 140
+2025-12-04 13:17:17 [INFO] rofa_parser - Detected type header 'L3 S5 R16 R15 R10 R3 R1' on page 140
+2025-12-04 13:17:17 [INFO] rofa_parser - Detected type header 'P13 P10 P9 L17 D1 C4' on page 140
+2025-12-04 13:17:19 [INFO] rofa_parser - Detected type header 'TWIST' on page 141
+2025-12-04 13:17:19 [INFO] rofa_parser - Detected type header 'TWIST' on page 141
+2025-12-04 13:17:19 [INFO] rofa_parser - Detected type header 'BZ-9950 SLEDESTOEL ZIT/RUG € 212 € 227 € 248 € 265' on page 141
+2025-12-04 13:17:21 [INFO] rofa_parser - Detected type header 'SWING BARKRUK FLAMENCO BARKRUK' on page 142
+2025-12-04 13:17:21 [INFO] rofa_parser - Detected type header 'SWING BARKRUK FLAMENCO BARKRUK' on page 142
+2025-12-04 13:17:21 [INFO] rofa_parser - Detected type header 'BK-1010-# € 320 € 342 € 374 € 396 BK-1030-# € 252 € 268 € 291 € 308' on page 142
+2025-12-04 13:17:21 [INFO] rofa_parser - Detected type header 'SG2 L48 SG2 L48' on page 142
+2025-12-04 13:17:21 [INFO] rofa_parser - Detected type header 'SWING SENZA BARKRUK' on page 142
+2025-12-04 13:17:21 [INFO] rofa_parser - Detected type header 'SWING BARKRUK' on page 142
+2025-12-04 13:17:21 [INFO] rofa_parser - Detected type header 'BK-1020-# € 286 € 304 € 332 € 353' on page 142
+2025-12-04 13:17:21 [INFO] rofa_parser - Detected type header 'SG2 L48' on page 142
+2025-12-04 13:17:22 [INFO] rofa_parser - Detected type header 'BUREAUSTOELEN' on page 143
+2025-12-04 13:17:22 [INFO] rofa_parser - Detected type header 'RUMBA' on page 143
+2025-12-04 13:17:22 [INFO] rofa_parser - Detected type header 'BS-8601-# € 269 € 276 € 285 € 294' on page 143
+2025-12-04 13:17:22 [INFO] rofa_parser - Detected type header 'BS-8602-# € 284 € 293 € 299 € 309' on page 143
+2025-12-04 13:17:22 [INFO] rofa_parser - Detected type header 'OPTIES' on page 143
+2025-12-04 13:17:22 [INFO] rofa_parser - Detected type header 'HERSTOFFEREN' on page 144
+2025-12-04 13:17:23 [INFO] rofa_parser - Detected type header 'ALGEMENE VOORWAARDEN' on page 145
+2025-12-04 13:17:23 [INFO] rofa_parser - Detected type header '5026 SC TILBURG' on page 146
+2025-12-04 13:17:23 [INFO] rofa_parser - Writing 2212 rows to CSV
+2025-12-04 13:17:24 [INFO] rofa_parser - Parsing completed successfully
